@@ -4,22 +4,21 @@
 4. image picker and picture function https://docs.expo.dev/tutorial/image-picker/
 5. https://github.com/react-native-maps/react-native-maps
 
-**How To Get a User's Location**
-Reference: https://codewithmosh.com/courses/955852/lectures/17711041
-`const [location, setLocation] = useState();
+# **How To Get a User's Location**
+### Reference: https://codewithmosh.com/courses/955852/lectures/17711041
+`const [location, setLocation] = useState();`
 
- const getLocation = async () => {
-	const {granted} = await Location.requestPermissionsAsync();
-        // Location.requestForegroundPermissionsAsync / Location.requestBackgroundPermissionsAsync
-	if (!granted) return “Allow current location to see listings in your area.”;
-	// const result = Location.getLastKnownPositionAsync();
-	// Location.getCurrentPositionAsync() is also an option
-        // has two properties, coords and timestamp
-	// const { coords: { latitude, longitude } } = await Location.getLastKnownPositionAsync();
-	// setLocation({ latitude, longitude })
+ `const getLocation = async () => {`
+	`const {granted} = await Location.requestPermissionsAsync();`
+        `// Location.requestForegroundPermissionsAsync / Location.requestBackgroundPermissionsAsync`
+	`if (!granted) return “Allow current location to see listings in your area.”;`
+	`// const result = Location.getLastKnownPositionAsync();`
+	`// Location.getCurrentPositionAsync() is also an option`
+        `// has two properties, coords and timestamp`
+	`// const { coords: { latitude, longitude } } = await Location.getLastKnownPositionAsync();`
+	`// setLocation({ latitude, longitude })`
 
- }
- useEffect(() => {
-	getLocation();
- }, [])
-`
+ `}`
+ `useEffect(() => {`
+	`getLocation();`
+ `}, [])`
