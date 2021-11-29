@@ -4,7 +4,7 @@
 4. image picker and picture function https://docs.expo.dev/tutorial/image-picker/
 5. https://github.com/react-native-maps/react-native-maps
 
-# **How To Get a User's Location**
+## **How To Get a User's Location**
 ### Reference: https://codewithmosh.com/courses/955852/lectures/17711041
 
 ```const [location, setLocation] = useState();
