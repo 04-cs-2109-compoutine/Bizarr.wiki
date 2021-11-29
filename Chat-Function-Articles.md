@@ -1,2 +1,12 @@
-* https://medium.com/@phylypo/react-native-simple-chat-with-firebase-and-giftedchat-f7dbdff2883a
-* https://github.com/FaridSafi/react-native-gifted-chat
+[Step by step instructions on creating a chat](https://medium.com/@phylypo/react-native-simple-chat-with-firebase-and-giftedchat-f7dbdff2883a)
+* Originally followed this article
+* This provides step by step instructions to create a simple chat 
+* There are also directions on firebase 
+
+[Github for React-Native-Gifted Chat]( https://github.com/FaridSafi/react-native-gifted-chat)
+* Helps with basic set up or boiler plate for Gifted Chat
+
+
+[Expo React Native Chat App | iOS and Android Chat App with React Native Gifted Chat and Firebase](https://www.youtube.com/watch?v=DnntmeVPLzc&t=813s)
+* This video shows you how to create a chat using GiftedChat
+* Also teaches how to connect chat to firebase
