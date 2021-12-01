@@ -14,3 +14,6 @@
 [One on One Chat using Gifted Chat](https://edisondevadoss.medium.com/react-native-chat-using-firebase-d4c0ef1ab0b5)
 * Most Gifted Chats create a chatroom where all users can chat in one common room
 * This article explains how to have private one to one chats my editing the firebase structure
+
+[Private Chat ](https://anshulborawake.medium.com/react-native-private-chat-application-7cd33ed19199)
+* Explains how to make a private chat using gifted chat
