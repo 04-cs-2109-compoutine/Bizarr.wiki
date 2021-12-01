@@ -10,3 +10,7 @@
 [Expo React Native Chat App | iOS and Android Chat App with React Native Gifted Chat and Firebase](https://www.youtube.com/watch?v=DnntmeVPLzc&t=813s)
 * This video shows you how to create a chat using GiftedChat
 * Also teaches how to connect chat to firebase
+
+[One on One Chat using Gifted Chat](https://edisondevadoss.medium.com/react-native-chat-using-firebase-d4c0ef1ab0b5)
+* Most Gifted Chats create a chatroom where all users can chat in one common room
+* This article explains how to have private one to one chats my editing the firebase structure
