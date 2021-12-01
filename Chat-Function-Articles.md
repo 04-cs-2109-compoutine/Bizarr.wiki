@@ -17,3 +17,5 @@
 
 [Private Chat ](https://anshulborawake.medium.com/react-native-private-chat-application-7cd33ed19199)
 * Explains how to make a private chat using gifted chat
+
+[Ben's resource on chat ](https://levelup.gitconnected.com/structure-firestore-firebase-for-scalable-chat-app-939c7a6cd0f5)
