@@ -22,3 +22,8 @@ setLocation({ latitude, longitude })
 useEffect(() => {
 	getLocation();
 }, [])```
+
+## **Directions, Geocoding API**
+### References: 
+https://github.com/marlove/react-native-geocoding
+* A geocoding module that uses Google's Geocoding API to translate addresses to coordinates.
