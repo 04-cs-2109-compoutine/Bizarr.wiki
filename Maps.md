@@ -23,6 +23,8 @@ useEffect(() => {
 	getLocation();
 }, [])
 ```
+### Reference: https://github.com/react-native-maps/react-native-maps
+* Our MapView component should also be able to request the user's location through the showsUserLocation prop (must be set to true)
 
 ## **Directions, Geocoding API**
 ### References: 
