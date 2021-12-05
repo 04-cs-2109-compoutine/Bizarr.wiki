@@ -19,3 +19,5 @@
 * Explains how to make a private chat using gifted chat
 
 [Ben's resource on chat ](https://levelup.gitconnected.com/structure-firestore-firebase-for-scalable-chat-app-939c7a6cd0f5)
+* Explains how to integrate chat into Firestore
+* Mentions how groups are needed in order to create private chats and size of chat is based on size of groups
